@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Kasir</title>
+
+    <link
+    rel="stylesheet"
+    href="style.css">
+
+    <script
+    src="https://kit.fontawesome.com/6b0f1d9f6f.js"
+    crossorigin="anonymous"></script>
+
+    <script
+    src="https://unpkg.com/html5-qrcode"
+    defer></script>
+
+    <script
+    src="kasir.js"
+    defer></script>
+
+</head>
+<body>
+
+<header>
+
+    <h1>Kasir</h1>
+
+</header>
+
+<div class="container">
+
+    <div class="card">
+
+        <h2>Input Barcode</h2>
+
+        <input
+        type="text"
+        id="barcodeInput"
+        placeholder="Masukkan barcode">
+
+        <button
+        id="tambahBtn">
+
+            Tambah Produk
+
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Keranjang Belanja</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Produk</th>
+
+                    <th>Harga</th>
+
+                    <th>Jumlah</th>
+
+                    <th>Subtotal</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody
+            id="keranjang">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <div class="card">
+
+        <h2>
+
+            Total :
+            Rp <span id="total">0</span>
+
+        </h2>
+
+    </div>
+
+    <button
+    id="bayarBtn">
+
+        Bayar
+
+    </button>
+
+</div>
+
+<nav>
+
+    <a href="index.html">
+
+        <i class="fa-solid fa-house"></i>
+
+        <span>Beranda</span>
+
+    </a>
+
+    <a href="kasir.html">
+
+        <i class="fa-solid fa-barcode"></i>
+
+        <span>Kasir</span>
+
+    </a>
+
+    <a href="produk.html">
+
+        <i class="fa-solid fa-boxes-stacked"></i>
+
+        <span>Produk</span>
+
+    </a>
+
+    <a href="riwayat.html">
+
+        <i class="fa-solid fa-clock-rotate-left"></i>
+
+        <span>Riwayat</span>
+
+    </a>
+
+</nav>
+
+</body>
+</html>
